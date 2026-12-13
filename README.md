@@ -2,6 +2,14 @@
 
 Système de design Repère : jetons et composants React accessibles, tirés du fichier Figma.
 
+- Démonstration : https://pampott.github.io/repere/
+- Paquet : https://www.npmjs.com/package/repere
+- Licence : MIT
+
+```bash
+npm install repere react react-dom lucide-react
+```
+
 ## Composants React
 
 `npm run build:lib` écrit `dist/lib/repere.js`, `dist/lib/repere.css` et les types. React 18 ou 19 et `lucide-react` sont des dépendances de pair.

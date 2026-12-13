@@ -1,9 +1,30 @@
 {
   "name": "repere",
   "version": "0.7.0",
-  "private": true,
-  "type": "module",
   "description": "Système de design Repère : jetons (DTCG, variables CSS) et composants React accessibles.",
+  "keywords": [
+    "design-system",
+    "accessibilite",
+    "accessibility",
+    "a11y",
+    "rgaa",
+    "wcag",
+    "react",
+    "design-tokens",
+    "dtcg",
+    "composants"
+  ],
+  "homepage": "https://pampott.github.io/repere/",
+  "bugs": {
+    "url": "https://github.com/Pampott/repere/issues"
+  },
+  "license": "MIT",
+  "author": "Paloma Celini (https://github.com/Pampott)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pampott/repere.git"
+  },
+  "type": "module",
   "scripts": {
     "tokens": "node export-dtcg.mjs tokens/.figma-dump.json tokens",
     "build:css": "node build-css.mjs",
@@ -19,7 +40,9 @@
     "test:couverture": "vitest run --coverage",
     "test:e2e": "playwright test",
     "test:e2e:maj": "playwright test --update-snapshots",
-    "verifier": "npm run lint && npm run format:check && npm run typecheck && npm run test:couverture && npm run build && npm run test:e2e"
+    "verifier": "npm run lint && npm run format:check && npm run typecheck && npm run test:couverture && npm run build && npm run test:e2e",
+    "prepublishOnly": "npm run verifier",
+    "build:demo": "vite build --config vite.demo.config.ts"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
@@ -58,7 +81,10 @@
     "./jetons.css": "./dist/repere.css"
   },
   "files": [
-    "dist"
+    "dist/lib",
+    "dist/repere.css",
+    "README.md",
+    "LICENSE"
   ],
   "sideEffects": [
     "**/*.css"
@@ -76,5 +102,8 @@
       "glob": "^15.0.3",
       "minimatch": "^11.0.13"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

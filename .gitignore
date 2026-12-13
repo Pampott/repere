@@ -6,3 +6,4 @@ test-results/
 tests-e2e/captures/**/*-darwin.png
 tests-e2e/captures/**/*-win32.png
 coverage/
+dist/demo/
