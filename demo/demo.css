@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: var(--rp-fond-canvas);
+  color: var(--rp-texte-defaut);
+  font: var(--rp-texte-corps-normal);
+}
+
+h1 {
+  margin: 0;
+  font: var(--rp-texte-titre-1);
+}
+
+.demo-entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--rp-espace-ecart-lg);
+}
+
+.demo-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-pile-sm);
+  margin-bottom: var(--rp-espace-pile-xl);
+}
+
+.demo-section > h2 {
+  margin: 0;
+  font: var(--rp-texte-titre-2);
+}
+
+.demo-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rp-espace-ecart-md);
+}
+
+.demo-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--rp-espace-ecart-lg);
+}
+
+.demo-formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-pile-sm);
+  max-width: 32rem;
+}
+
+.demo-texte {
+  margin: 0;
+}
+
+.rp-gabarit__lateral .rp-carte {
+  position: sticky;
+  top: var(--rp-espace-marge-interne-md);
+}

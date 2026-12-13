@@ -1,0 +1,400 @@
+{
+  "texte": {
+    "titre": {
+      "1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.titre}",
+          "fontSize": "{titre-1.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": -0.48,
+            "unit": "px"
+          },
+          "lineHeight": 1.167
+        }
+      },
+      "2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.titre}",
+          "fontSize": "{titre-2.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": -0.16,
+            "unit": "px"
+          },
+          "lineHeight": 1.25
+        }
+      },
+      "3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{titre-3.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.333
+        }
+      },
+      "4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{titre-4.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        }
+      },
+      "display": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.titre}",
+          "fontSize": "{display.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": -0.9,
+            "unit": "px"
+          },
+          "lineHeight": 1.133
+        }
+      }
+    },
+    "corps": {
+      "grand": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps-grand.taille}",
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.556
+        }
+      },
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps.taille}",
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        }
+      },
+      "normal-fort": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        }
+      },
+      "petit": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps-petit.taille}",
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.429
+        }
+      },
+      "petit-fort": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps-petit.taille}",
+          "fontWeight": 600,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.429
+        }
+      }
+    },
+    "libelle": {
+      "normal": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps.taille}",
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        }
+      },
+      "petit": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{police.famille.sans}",
+          "fontSize": "{corps-petit.taille}",
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.429
+        }
+      }
+    },
+    "legende": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{police.famille.sans}",
+        "fontSize": "{legende.taille}",
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0.02,
+          "unit": "px"
+        },
+        "lineHeight": 1.333
+      }
+    },
+    "code": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{police.famille.mono}",
+        "fontSize": "{corps-petit.taille}",
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.429
+      }
+    }
+  },
+  "effet": {
+    "elevation": {
+      "1": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "color": "{ombre.portee}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 1,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 3,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            },
+            "inset": false
+          },
+          {
+            "color": "{ombre.ambiante}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 1,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 2,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            },
+            "inset": false
+          }
+        ]
+      },
+      "2": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "color": "{ombre.portee}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 6,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 16,
+              "unit": "px"
+            },
+            "spread": {
+              "value": -2,
+              "unit": "px"
+            },
+            "inset": false
+          },
+          {
+            "color": "{ombre.ambiante}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 2,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 4,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            },
+            "inset": false
+          }
+        ]
+      },
+      "3": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "color": "{ombre.portee}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 16,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 40,
+              "unit": "px"
+            },
+            "spread": {
+              "value": -4,
+              "unit": "px"
+            },
+            "inset": false
+          },
+          {
+            "color": "{ombre.ambiante}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 4,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 8,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            },
+            "inset": false
+          }
+        ]
+      }
+    },
+    "focus": {
+      "anneau": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "color": "{fond.canvas}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 0,
+              "unit": "px"
+            },
+            "spread": "{focus.decalage}",
+            "inset": false
+          },
+          {
+            "color": "{bordure.focus}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 0,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 4,
+              "unit": "px"
+            },
+            "inset": false
+          }
+        ]
+      },
+      "anneau-interieur": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "color": "{bordure.focus}",
+            "offsetX": {
+              "value": 0,
+              "unit": "px"
+            },
+            "offsetY": {
+              "value": 0,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 0,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 2,
+              "unit": "px"
+            },
+            "inset": true
+          }
+        ]
+      }
+    }
+  }
+}

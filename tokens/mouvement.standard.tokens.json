@@ -1,0 +1,90 @@
+{
+  "duree": {
+    "rapide": {
+      "$type": "duration",
+      "$value": {
+        "value": 100,
+        "unit": "ms"
+      },
+      "$description": "Survol, focus, changement de couleur. En millisecondes. Mode Réduit : 0, pour prefers-reduced-motion.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-duree-rapide"
+        }
+      }
+    },
+    "moyenne": {
+      "$type": "duration",
+      "$value": {
+        "value": 200,
+        "unit": "ms"
+      },
+      "$description": "Apparition d'une infobulle, d'une liste, changement d'onglet. En millisecondes. Mode Réduit : 0, pour prefers-reduced-motion.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-duree-moyenne"
+        }
+      }
+    },
+    "lente": {
+      "$type": "duration",
+      "$value": {
+        "value": 300,
+        "unit": "ms"
+      },
+      "$description": "Ouverture d'une modale, d'un panneau. En millisecondes. Mode Réduit : 0, pour prefers-reduced-motion.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-duree-lente"
+        }
+      }
+    }
+  },
+  "courbe": {
+    "standard": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$description": "Déplacement d'un élément déjà visible. Mode Réduit : linear.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-courbe-standard"
+        }
+      }
+    },
+    "entree": {
+      "$type": "cubicBezier",
+      "$value": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "$description": "Élément qui apparaît : rapide au début, doux à la fin. Mode Réduit : linear.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-courbe-entree"
+        }
+      }
+    },
+    "sortie": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.3,
+        0,
+        1,
+        1
+      ],
+      "$description": "Élément qui disparaît : doux au début, rapide à la fin. Mode Réduit : linear.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-courbe-sortie"
+        }
+      }
+    }
+  }
+}

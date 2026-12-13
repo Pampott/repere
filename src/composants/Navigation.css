@@ -1,0 +1,267 @@
+/* Onglets : l'onglet sélectionné a un trait de 3 px, le texte de marque et une graisse forte. */
+.rp-onglets__liste {
+  display: flex;
+  gap: var(--rp-espace-ecart-xs);
+  overflow-x: auto;
+  border-bottom: var(--rp-bordure-epaisseur-defaut) solid var(--rp-onglet-separateur);
+}
+
+.rp-onglet {
+  position: relative;
+  min-height: var(--rp-taille-cible-confort);
+  padding: 0 var(--rp-onglet-marge-x);
+  border: 0;
+  border-radius: var(--rp-rayon-controle) var(--rp-rayon-controle) 0 0;
+  background: transparent;
+  color: var(--rp-onglet-texte);
+  font: var(--rp-texte-libelle-normal);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.rp-onglet::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: transparent;
+}
+
+.rp-onglet:hover:not(:disabled) {
+  color: var(--rp-onglet-texte-survol);
+}
+
+.rp-onglet:hover:not(:disabled):not([aria-selected='true'])::after {
+  background: var(--rp-onglet-indicateur-survol);
+}
+
+.rp-onglet[aria-selected='true'] {
+  color: var(--rp-onglet-texte-selectionne);
+  font: var(--rp-texte-corps-normal-fort);
+}
+
+.rp-onglet[aria-selected='true']::after {
+  background: var(--rp-onglet-indicateur);
+}
+
+.rp-onglet:disabled {
+  color: var(--rp-texte-desactive);
+  cursor: not-allowed;
+}
+
+.rp-onglets__panneau {
+  padding: var(--rp-espace-marge-interne-md) 0;
+  border-radius: var(--rp-rayon-discret);
+  font: var(--rp-texte-corps-normal);
+  color: var(--rp-texte-defaut);
+}
+
+/* Fil d'Ariane : passe à la ligne sur petit écran. */
+.rp-fil-ariane__liste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rp-espace-ecart-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: var(--rp-texte-corps-petit);
+}
+
+.rp-fil-ariane__niveau {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rp-espace-ecart-xs);
+}
+
+.rp-fil-ariane__lien {
+  color: var(--rp-fil-ariane-lien);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  border-radius: var(--rp-rayon-discret);
+}
+
+.rp-fil-ariane__separateur {
+  color: var(--rp-fil-ariane-separateur);
+}
+
+.rp-fil-ariane__courant {
+  color: var(--rp-fil-ariane-courant);
+  font-weight: var(--rp-graisse-semibold);
+}
+
+/* Étapes */
+.rp-etapes__liste {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rp-etape {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-ecart-sm);
+}
+
+/* Segment entre deux pastilles. */
+.rp-etape:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 40px;
+  right: 8px;
+  height: 2px;
+  background: var(--rp-etapes-ligne);
+}
+
+.rp-etape--terminee:not(:last-child)::after {
+  background: var(--rp-etapes-ligne-terminee);
+}
+
+.rp-etape__pastille {
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  border: var(--rp-bordure-epaisseur-defaut) solid var(--rp-etapes-a-venir);
+  border-radius: var(--rp-rayon-pilule);
+  background: var(--rp-etapes-pastille);
+  color: var(--rp-texte-attenue);
+  font: var(--rp-texte-corps-petit-fort);
+}
+
+.rp-etape--en-cours .rp-etape__pastille {
+  border: 3px solid var(--rp-etapes-en-cours);
+  color: var(--rp-texte-marque);
+}
+
+.rp-etape--terminee .rp-etape__pastille {
+  border-color: var(--rp-etapes-terminee);
+  background: var(--rp-etapes-terminee);
+  color: var(--rp-etapes-coche);
+}
+
+.rp-etape__textes {
+  display: flex;
+  flex-direction: column;
+  padding-right: var(--rp-espace-ecart-sm);
+}
+
+.rp-etape__libelle {
+  font: var(--rp-texte-corps-petit-fort);
+  color: var(--rp-texte-defaut);
+}
+
+.rp-etape__statut {
+  font: var(--rp-texte-legende);
+  color: var(--rp-texte-attenue);
+}
+
+.rp-etapes__compact {
+  display: none;
+}
+
+.rp-etapes__compteur {
+  margin: 0;
+  font: var(--rp-texte-corps-petit);
+  color: var(--rp-texte-attenue);
+}
+
+.rp-etapes__nom {
+  margin: 0 0 var(--rp-espace-ecart-sm);
+  font: var(--rp-texte-corps-normal-fort);
+}
+
+.rp-etapes__barre {
+  height: 4px;
+  border-radius: var(--rp-rayon-pilule);
+  background: var(--rp-etapes-ligne);
+}
+
+.rp-etapes__barre > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--rp-etapes-ligne-terminee);
+}
+
+.rp-etapes--compact .rp-etapes__liste { display: none; }
+.rp-etapes--compact .rp-etapes__compact { display: block; }
+
+@media (max-width: 29.99rem) {
+  .rp-etapes--auto .rp-etapes__liste { display: none; }
+  .rp-etapes--auto .rp-etapes__compact { display: block; }
+}
+
+/* Pagination */
+.rp-pagination__liste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rp-espace-ecart-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rp-pagination__lien {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--rp-espace-ecart-xs);
+  box-sizing: border-box;
+  min-width: var(--rp-pagination-taille);
+  height: var(--rp-pagination-taille);
+  padding: 0 var(--rp-espace-marge-interne-sm);
+  border-radius: var(--rp-pagination-rayon);
+  color: var(--rp-pagination-texte);
+  font: var(--rp-texte-libelle-normal);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+a.rp-pagination__lien:hover {
+  background: var(--rp-pagination-survol);
+}
+
+.rp-pagination__lien--courante {
+  background: var(--rp-pagination-courante-fond);
+  color: var(--rp-pagination-courante-texte);
+  font: var(--rp-texte-corps-normal-fort);
+  text-decoration: none;
+}
+
+.rp-pagination__ellipse {
+  min-width: var(--rp-taille-cible-minimum);
+  text-align: center;
+  color: var(--rp-texte-attenue);
+}
+
+/* Lien d'évitement : masqué hors focus (jamais display: none), en haut à gauche au premier Tab. */
+.rp-evitement {
+  position: absolute;
+  top: var(--rp-espace-marge-interne-sm);
+  left: var(--rp-espace-marge-interne-sm);
+  z-index: 1000;
+  padding: var(--rp-espace-marge-interne-sm) var(--rp-espace-marge-interne-md);
+  border-radius: var(--rp-evitement-rayon);
+  background: var(--rp-evitement-fond);
+  color: var(--rp-evitement-texte);
+  font: var(--rp-texte-libelle-normal);
+  text-decoration: underline;
+  transform: translateY(calc(-100% - var(--rp-espace-marge-interne-md)));
+}
+
+.rp-evitement:focus {
+  transform: none;
+  outline: 2px solid transparent;
+  box-shadow: var(--rp-effet-focus-anneau);
+}
+
+.rp-evitement:not(:focus) {
+  clip-path: inset(50%);
+}

@@ -1,0 +1,1226 @@
+{
+  "bouton": {
+    "hauteur": {
+      "moyen": {
+        "$type": "dimension",
+        "$value": "{taille.cible.confort}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-hauteur-moyen"
+          }
+        }
+      },
+      "petit": {
+        "$type": "dimension",
+        "$value": "{taille.controle.sm}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-hauteur-petit"
+          }
+        }
+      }
+    },
+    "marge-x": {
+      "moyen": {
+        "$type": "dimension",
+        "$value": "{espace.marge-interne.md}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-marge-x-moyen"
+          }
+        }
+      },
+      "petit": {
+        "$type": "dimension",
+        "$value": "{dimension.12}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-marge-x-petit"
+          }
+        }
+      }
+    },
+    "ecart": {
+      "$type": "dimension",
+      "$value": "{espace.ecart.sm}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bouton-ecart"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.controle}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bouton-rayon"
+        }
+      }
+    },
+    "principal": {
+      "fond": {
+        "$type": "color",
+        "$value": "{fond.marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-principal-fond"
+          }
+        }
+      },
+      "fond-survol": {
+        "$type": "color",
+        "$value": "{fond.marque-survol}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-principal-fond-survol"
+          }
+        }
+      },
+      "texte": {
+        "$type": "color",
+        "$value": "{texte.sur-marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-principal-texte"
+          }
+        }
+      },
+      "fond-presse": {
+        "$type": "color",
+        "$value": "{fond.marque-presse}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-principal-fond-presse"
+          }
+        }
+      }
+    },
+    "secondaire": {
+      "fond": {
+        "$type": "color",
+        "$value": "{fond.surface}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-secondaire-fond"
+          }
+        }
+      },
+      "fond-survol": {
+        "$type": "color",
+        "$value": "{fond.marque-discret}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-secondaire-fond-survol"
+          }
+        }
+      },
+      "bordure": {
+        "$type": "color",
+        "$value": "{bordure.marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-secondaire-bordure"
+          }
+        }
+      },
+      "texte": {
+        "$type": "color",
+        "$value": "{texte.marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-secondaire-texte"
+          }
+        }
+      },
+      "fond-presse": {
+        "$type": "color",
+        "$value": "{fond.marque-discret-presse}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-secondaire-fond-presse"
+          }
+        }
+      }
+    },
+    "discret": {
+      "fond-survol": {
+        "$type": "color",
+        "$value": "{fond.neutre-discret}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-discret-fond-survol"
+          }
+        }
+      },
+      "texte": {
+        "$type": "color",
+        "$value": "{texte.marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-discret-texte"
+          }
+        }
+      },
+      "fond-presse": {
+        "$type": "color",
+        "$value": "{fond.neutre-presse}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-discret-fond-presse"
+          }
+        }
+      }
+    },
+    "danger": {
+      "fond": {
+        "$type": "color",
+        "$value": "{fond.danger}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-danger-fond"
+          }
+        }
+      },
+      "fond-survol": {
+        "$type": "color",
+        "$value": "{fond.danger-survol}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-danger-fond-survol"
+          }
+        }
+      },
+      "texte": {
+        "$type": "color",
+        "$value": "{texte.sur-marque}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-danger-texte"
+          }
+        }
+      },
+      "fond-presse": {
+        "$type": "color",
+        "$value": "{fond.danger-presse}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-danger-fond-presse"
+          }
+        }
+      }
+    },
+    "desactive": {
+      "fond": {
+        "$type": "color",
+        "$value": "{fond.desactive}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-desactive-fond"
+          }
+        }
+      },
+      "texte": {
+        "$type": "color",
+        "$value": "{texte.desactive}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bouton-desactive-texte"
+          }
+        }
+      }
+    }
+  },
+  "champ": {
+    "hauteur": {
+      "$type": "dimension",
+      "$value": "{taille.cible.confort}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-hauteur"
+        }
+      }
+    },
+    "marge-x": {
+      "$type": "dimension",
+      "$value": "{dimension.12}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-marge-x"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.controle}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-rayon"
+        }
+      }
+    },
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-fond"
+        }
+      }
+    },
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.forte}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-bordure"
+        }
+      }
+    },
+    "bordure-survol": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-bordure-survol"
+        }
+      }
+    },
+    "bordure-erreur": {
+      "$type": "color",
+      "$value": "{bordure.danger}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-bordure-erreur"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-texte"
+        }
+      }
+    },
+    "indication": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-indication"
+        }
+      }
+    },
+    "erreur": {
+      "$type": "color",
+      "$value": "{texte.danger}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-erreur"
+        }
+      }
+    },
+    "fond-lecture-seule": {
+      "$type": "color",
+      "$value": "{fond.canvas}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-fond-lecture-seule"
+        }
+      }
+    },
+    "bordure-lecture-seule": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-champ-bordure-lecture-seule"
+        }
+      }
+    }
+  },
+  "selection": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{taille.icone.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-selection-taille"
+        }
+      }
+    },
+    "fond-coche": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-selection-fond-coche"
+        }
+      }
+    },
+    "coche": {
+      "$type": "color",
+      "$value": "{texte.sur-marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-selection-coche"
+        }
+      }
+    },
+    "fond-coche-survol": {
+      "$type": "color",
+      "$value": "{fond.marque-survol}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-selection-fond-coche-survol"
+        }
+      }
+    }
+  },
+  "interrupteur": {
+    "largeur": {
+      "$type": "dimension",
+      "$value": "{taille.controle.sm}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-largeur"
+        }
+      }
+    },
+    "hauteur": {
+      "$type": "dimension",
+      "$value": "{taille.icone.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-hauteur"
+        }
+      }
+    },
+    "fond-actif": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-fond-actif"
+        }
+      }
+    },
+    "fond-inactif": {
+      "$type": "color",
+      "$value": "{bordure.forte}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-fond-inactif"
+        }
+      }
+    },
+    "pastille": {
+      "$type": "color",
+      "$value": "{fond.surface}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-pastille"
+        }
+      }
+    },
+    "fond-actif-survol": {
+      "$type": "color",
+      "$value": "{fond.marque-survol}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-fond-actif-survol"
+        }
+      }
+    },
+    "fond-inactif-survol": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-interrupteur-fond-inactif-survol"
+        }
+      }
+    }
+  },
+  "badge": {
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.pilule}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-badge-rayon"
+        }
+      }
+    },
+    "marge-x": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.sm}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-badge-marge-x"
+        }
+      }
+    }
+  },
+  "alerte": {
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.conteneur}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-alerte-rayon"
+        }
+      }
+    },
+    "marge": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-alerte-marge"
+        }
+      }
+    }
+  },
+  "carte": {
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.conteneur}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-carte-rayon"
+        }
+      }
+    },
+    "marge": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.lg}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-carte-marge"
+        }
+      }
+    },
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-carte-fond"
+        }
+      }
+    },
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-carte-bordure"
+        }
+      }
+    }
+  },
+  "liste": {
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface-elevee}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-fond"
+        }
+      }
+    },
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-bordure"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.controle}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-rayon"
+        }
+      }
+    },
+    "option-survol": {
+      "$type": "color",
+      "$value": "{fond.neutre-discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-option-survol"
+        }
+      }
+    },
+    "option-selectionnee": {
+      "$type": "color",
+      "$value": "{fond.marque-discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-option-selectionnee"
+        }
+      }
+    },
+    "option-texte-selectionnee": {
+      "$type": "color",
+      "$value": "{texte.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-liste-option-texte-selectionnee"
+        }
+      }
+    }
+  },
+  "recapitulatif": {
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.danger}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-recapitulatif-bordure"
+        }
+      }
+    },
+    "lien": {
+      "$type": "color",
+      "$value": "{texte.danger}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-recapitulatif-lien"
+        }
+      }
+    }
+  },
+  "onglet": {
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-texte"
+        }
+      }
+    },
+    "texte-survol": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-texte-survol"
+        }
+      }
+    },
+    "texte-selectionne": {
+      "$type": "color",
+      "$value": "{texte.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-texte-selectionne"
+        }
+      }
+    },
+    "indicateur": {
+      "$type": "color",
+      "$value": "{bordure.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-indicateur"
+        }
+      }
+    },
+    "indicateur-survol": {
+      "$type": "color",
+      "$value": "{bordure.forte}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-indicateur-survol"
+        }
+      }
+    },
+    "separateur": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-separateur"
+        }
+      }
+    },
+    "marge-x": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-onglet-marge-x"
+        }
+      }
+    }
+  },
+  "infobulle": {
+    "fond": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-infobulle-fond"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.inverse}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-infobulle-texte"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-infobulle-rayon"
+        }
+      }
+    }
+  },
+  "modale": {
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface-elevee}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-modale-fond"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.dialogue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-modale-rayon"
+        }
+      }
+    },
+    "voile": {
+      "$type": "color",
+      "$value": "{fond.voile}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-modale-voile"
+        }
+      }
+    },
+    "marge": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.xl}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-modale-marge"
+        }
+      }
+    }
+  },
+  "accordeon": {
+    "titre": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-titre"
+        }
+      }
+    },
+    "icone": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-icone"
+        }
+      }
+    },
+    "fond-survol": {
+      "$type": "color",
+      "$value": "{fond.neutre-discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-fond-survol"
+        }
+      }
+    },
+    "separateur": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-separateur"
+        }
+      }
+    },
+    "marge": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-marge"
+        }
+      }
+    },
+    "hauteur": {
+      "$type": "dimension",
+      "$value": "{taille.cible.confort}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-accordeon-hauteur"
+        }
+      }
+    }
+  },
+  "notification": {
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface-elevee}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-notification-fond"
+        }
+      }
+    },
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-notification-bordure"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.conteneur}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-notification-rayon"
+        }
+      }
+    },
+    "marge": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-notification-marge"
+        }
+      }
+    },
+    "ton": {
+      "info": {
+        "$type": "color",
+        "$value": "{texte.info}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-notification-ton-info"
+          }
+        }
+      },
+      "succes": {
+        "$type": "color",
+        "$value": "{texte.succes}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-notification-ton-succes"
+          }
+        }
+      },
+      "avertissement": {
+        "$type": "color",
+        "$value": "{texte.avertissement}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-notification-ton-avertissement"
+          }
+        }
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{texte.danger}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-notification-ton-danger"
+          }
+        }
+      }
+    }
+  },
+  "fil-ariane": {
+    "lien": {
+      "$type": "color",
+      "$value": "{texte.lien}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fil-ariane-lien"
+        }
+      }
+    },
+    "courant": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fil-ariane-courant"
+        }
+      }
+    },
+    "separateur": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fil-ariane-separateur"
+        }
+      }
+    }
+  },
+  "etapes": {
+    "terminee": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-terminee"
+        }
+      }
+    },
+    "coche": {
+      "$type": "color",
+      "$value": "{texte.sur-marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-coche"
+        }
+      }
+    },
+    "en-cours": {
+      "$type": "color",
+      "$value": "{bordure.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-en-cours"
+        }
+      }
+    },
+    "a-venir": {
+      "$type": "color",
+      "$value": "{bordure.forte}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-a-venir"
+        }
+      }
+    },
+    "ligne": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-ligne"
+        }
+      }
+    },
+    "ligne-terminee": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-ligne-terminee"
+        }
+      }
+    },
+    "pastille": {
+      "$type": "dimension",
+      "$value": "{dimension.32}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-etapes-pastille"
+        }
+      }
+    }
+  },
+  "pagination": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{taille.cible.confort}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-taille"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.controle}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-rayon"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.lien}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-texte"
+        }
+      }
+    },
+    "survol": {
+      "$type": "color",
+      "$value": "{fond.neutre-discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-survol"
+        }
+      }
+    },
+    "courante-fond": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-courante-fond"
+        }
+      }
+    },
+    "courante-texte": {
+      "$type": "color",
+      "$value": "{texte.sur-marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-pagination-courante-texte"
+        }
+      }
+    }
+  },
+  "evitement": {
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-evitement-fond"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.sur-marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-evitement-texte"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.controle}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-evitement-rayon"
+        }
+      }
+    }
+  },
+  "zone-texte": {
+    "hauteur-min": {
+      "$type": "dimension",
+      "$value": "{dimension.96}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-zone-texte-hauteur-min"
+        }
+      }
+    }
+  },
+  "quantite": {
+    "largeur-valeur": {
+      "$type": "dimension",
+      "$value": "{taille.controle.lg}",
+      "$description": "Largeur du champ de valeur du sélecteur de quantité.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-quantite-largeur-valeur"
+        }
+      }
+    }
+  },
+  "chargement": {
+    "indicateur": {
+      "$type": "color",
+      "$value": "{texte.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-chargement-indicateur"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-chargement-texte"
+        }
+      }
+    }
+  },
+  "groupe": {
+    "ecart": {
+      "$type": "dimension",
+      "$value": "{espace.ecart.sm}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-groupe-ecart"
+        }
+      }
+    },
+    "ecart-options": {
+      "$type": "dimension",
+      "$value": "{espace.ecart.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-groupe-ecart-options"
+        }
+      }
+    },
+    "barre-erreur": {
+      "$type": "color",
+      "$value": "{bordure.danger}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-groupe-barre-erreur"
+        }
+      }
+    },
+    "marge-erreur": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-groupe-marge-erreur"
+        }
+      }
+    }
+  },
+  "tableau": {
+    "fond": {
+      "$type": "color",
+      "$value": "{fond.surface}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-fond"
+        }
+      }
+    },
+    "entete-fond": {
+      "$type": "color",
+      "$value": "{fond.neutre-discret}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-entete-fond"
+        }
+      }
+    },
+    "texte": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-texte"
+        }
+      }
+    },
+    "entete-texte": {
+      "$type": "color",
+      "$value": "{texte.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-entete-texte"
+        }
+      }
+    },
+    "legende": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-legende"
+        }
+      }
+    },
+    "bordure": {
+      "$type": "color",
+      "$value": "{bordure.defaut}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-bordure"
+        }
+      }
+    },
+    "rayon": {
+      "$type": "dimension",
+      "$value": "{rayon.conteneur}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-rayon"
+        }
+      }
+    },
+    "marge-x": {
+      "$type": "dimension",
+      "$value": "{espace.marge-interne.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-marge-x"
+        }
+      }
+    },
+    "marge-y": {
+      "$type": "dimension",
+      "$value": "{espace.ecart.md}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-marge-y"
+        }
+      }
+    },
+    "icone-tri": {
+      "$type": "color",
+      "$value": "{texte.attenue}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-icone-tri"
+        }
+      }
+    },
+    "icone-tri-actif": {
+      "$type": "color",
+      "$value": "{texte.marque}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-tableau-icone-tri-actif"
+        }
+      }
+    }
+  }
+}

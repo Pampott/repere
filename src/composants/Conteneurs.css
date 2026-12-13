@@ -1,0 +1,203 @@
+/* Carte : le titre vient avant le surtitre dans le code (lu en premier), l'ordre visuel est rétabli par order. */
+.rp-carte {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-ecart-sm);
+  padding: var(--rp-carte-marge);
+  border: var(--rp-bordure-epaisseur-defaut) solid var(--rp-carte-bordure);
+  border-radius: var(--rp-carte-rayon);
+  background: var(--rp-carte-fond);
+  color: var(--rp-texte-defaut);
+}
+
+.rp-carte__surtitre {
+  order: -1;
+  margin: 0;
+  font: var(--rp-texte-legende);
+  font-weight: var(--rp-graisse-semibold);
+  color: var(--rp-texte-marque);
+}
+
+.rp-carte__titre {
+  margin: 0;
+  font: var(--rp-texte-titre-4);
+}
+
+.rp-carte__texte {
+  margin: 0;
+  font: var(--rp-texte-corps-petit);
+  color: var(--rp-texte-attenue);
+}
+
+.rp-carte__appel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rp-espace-ecart-xs);
+  margin: var(--rp-espace-ecart-xs) 0 0;
+  font: var(--rp-texte-corps-petit-fort);
+  color: var(--rp-texte-marque);
+}
+
+.rp-carte__lien {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Le lien du titre couvre toute la carte. */
+.rp-carte__lien::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.rp-carte--cliquable {
+  transition: box-shadow var(--rp-duree-rapide) var(--rp-courbe-standard), border-color var(--rp-duree-rapide) var(--rp-courbe-standard);
+}
+
+.rp-carte--cliquable:hover {
+  border-color: var(--rp-bordure-forte);
+  box-shadow: var(--rp-effet-elevation-2);
+}
+
+.rp-carte--cliquable:hover .rp-carte__titre {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.rp-carte--cliquable:has(.rp-carte__lien:focus-visible) {
+  border-color: var(--rp-bordure-focus);
+  box-shadow: var(--rp-effet-focus-anneau);
+}
+
+.rp-carte__lien:focus-visible {
+  outline: 2px solid transparent;
+}
+
+/* Accordéon */
+.rp-accordeon {
+  border-top: var(--rp-bordure-epaisseur-defaut) solid var(--rp-accordeon-separateur);
+}
+
+.rp-accordeon__element {
+  border-bottom: var(--rp-bordure-epaisseur-defaut) solid var(--rp-accordeon-separateur);
+}
+
+.rp-accordeon__titre {
+  margin: 0;
+}
+
+.rp-accordeon__declencheur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--rp-espace-ecart-md);
+  width: 100%;
+  min-height: var(--rp-accordeon-hauteur);
+  padding: var(--rp-espace-marge-interne-sm) var(--rp-accordeon-marge);
+  border: 0;
+  border-radius: var(--rp-rayon-controle);
+  background: transparent;
+  color: var(--rp-accordeon-titre);
+  font: var(--rp-texte-corps-normal-fort);
+  text-align: left;
+  cursor: pointer;
+}
+
+.rp-accordeon__declencheur:hover {
+  background: var(--rp-accordeon-fond-survol);
+}
+
+.rp-accordeon__chevron {
+  color: var(--rp-accordeon-icone);
+  transition: transform var(--rp-duree-moyenne) var(--rp-courbe-standard);
+}
+
+.rp-accordeon__declencheur[aria-expanded='true'] .rp-accordeon__chevron {
+  transform: rotate(180deg);
+}
+
+.rp-accordeon__panneau {
+  padding: 0 var(--rp-accordeon-marge) var(--rp-accordeon-marge);
+  font: var(--rp-texte-corps-normal);
+  color: var(--rp-texte-defaut);
+}
+
+.rp-accordeon__panneau > :first-child { margin-top: 0; }
+.rp-accordeon__panneau > :last-child { margin-bottom: 0; }
+
+/* Tableau */
+.rp-tableau__defilement {
+  overflow-x: auto;
+  border-radius: var(--rp-tableau-rayon);
+}
+
+.rp-tableau__table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: var(--rp-tableau-texte);
+  font: var(--rp-texte-corps-petit);
+}
+
+.rp-tableau__legende {
+  padding-bottom: var(--rp-espace-ecart-sm);
+  text-align: left;
+  font: var(--rp-texte-corps-petit-fort);
+  color: var(--rp-texte-defaut);
+}
+
+.rp-tableau__entete,
+.rp-tableau__cellule {
+  padding: var(--rp-tableau-marge-y) var(--rp-tableau-marge-x);
+  border-bottom: var(--rp-bordure-epaisseur-defaut) solid var(--rp-tableau-bordure);
+  background: var(--rp-tableau-fond);
+  vertical-align: middle;
+}
+
+.rp-tableau__entete {
+  background: var(--rp-tableau-entete-fond);
+  color: var(--rp-tableau-entete-texte);
+  font: var(--rp-texte-legende);
+  font-weight: var(--rp-graisse-semibold);
+  white-space: nowrap;
+}
+
+th.rp-tableau__cellule {
+  font-weight: inherit;
+}
+
+.rp-tableau__cellule--debut { text-align: left; }
+.rp-tableau__cellule--fin { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Bordure et coins arrondis sur le tableau (border-collapse: separate). */
+.rp-tableau__table thead tr:first-child > :first-child { border-top-left-radius: var(--rp-tableau-rayon); }
+.rp-tableau__table thead tr:first-child > :last-child { border-top-right-radius: var(--rp-tableau-rayon); }
+.rp-tableau__table tbody tr:last-child > * { border-bottom: 0; }
+.rp-tableau__table tbody tr:last-child > :first-child { border-bottom-left-radius: var(--rp-tableau-rayon); }
+.rp-tableau__table tbody tr:last-child > :last-child { border-bottom-right-radius: var(--rp-tableau-rayon); }
+
+/* La bordure est sur la grille du tableau : la légende reste au-dessus, hors du cadre. */
+.rp-tableau__table {
+  border: var(--rp-bordure-epaisseur-defaut) solid var(--rp-tableau-bordure);
+  border-radius: var(--rp-tableau-rayon);
+}
+
+.rp-tableau__tri {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rp-espace-ecart-xs);
+  min-height: var(--rp-taille-cible-minimum);
+  margin: -4px -6px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: var(--rp-rayon-discret);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.rp-tableau__icone-tri { color: var(--rp-tableau-icone-tri); }
+.rp-tableau__icone-tri--actif { color: var(--rp-tableau-icone-tri-actif); }

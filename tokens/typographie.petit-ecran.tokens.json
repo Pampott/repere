@@ -1,0 +1,182 @@
+{
+  "display": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.40}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-display-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.48}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-display-interligne"
+        }
+      }
+    }
+  },
+  "titre-1": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.32}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-1-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.40}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-1-interligne"
+        }
+      }
+    }
+  },
+  "titre-2": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.28}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-2-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.36}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-2-interligne"
+        }
+      }
+    }
+  },
+  "titre-3": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.20}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-3-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.28}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-3-interligne"
+        }
+      }
+    }
+  },
+  "titre-4": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.18}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-4-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.28}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-titre-4-interligne"
+        }
+      }
+    }
+  },
+  "corps-grand": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.18}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-grand-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.28}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-grand-interligne"
+        }
+      }
+    }
+  },
+  "corps": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.16}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.24}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-interligne"
+        }
+      }
+    }
+  },
+  "corps-petit": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.14}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-petit-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.20}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-corps-petit-interligne"
+        }
+      }
+    }
+  },
+  "legende": {
+    "taille": {
+      "$type": "dimension",
+      "$value": "{police.taille.12}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-legende-taille"
+        }
+      }
+    },
+    "interligne": {
+      "$type": "dimension",
+      "$value": "{police.interligne.16}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-legende-interligne"
+        }
+      }
+    }
+  }
+}

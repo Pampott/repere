@@ -1,0 +1,165 @@
+/* Badge */
+.rp-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--rp-badge-marge-x);
+  border-radius: var(--rp-badge-rayon);
+  font: var(--rp-texte-corps-petit-fort);
+  white-space: nowrap;
+}
+
+.rp-badge--neutre { background: var(--rp-fond-neutre-discret); color: var(--rp-texte-defaut); }
+.rp-badge--marque { background: var(--rp-fond-marque-discret); color: var(--rp-texte-marque); }
+.rp-badge--succes { background: var(--rp-fond-succes-discret); color: var(--rp-texte-succes); }
+.rp-badge--avertissement { background: var(--rp-fond-avertissement-discret); color: var(--rp-texte-avertissement); }
+.rp-badge--danger { background: var(--rp-fond-danger-discret); color: var(--rp-texte-danger); }
+.rp-badge--info { background: var(--rp-fond-info-discret); color: var(--rp-texte-info); }
+
+/* Alerte */
+.rp-alerte {
+  --_ton: var(--rp-texte-info);
+  --_fond: var(--rp-fond-info-discret);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--rp-espace-ecart-sm);
+  padding: var(--rp-alerte-marge);
+  border: var(--rp-bordure-epaisseur-defaut) solid var(--_ton);
+  border-radius: var(--rp-alerte-rayon);
+  background: var(--_fond);
+  color: var(--rp-texte-defaut);
+}
+
+.rp-alerte--succes { --_ton: var(--rp-texte-succes); --_fond: var(--rp-fond-succes-discret); }
+.rp-alerte--avertissement { --_ton: var(--rp-texte-avertissement); --_fond: var(--rp-fond-avertissement-discret); }
+.rp-alerte--danger { --_ton: var(--rp-texte-danger); --_fond: var(--rp-fond-danger-discret); }
+
+.rp-alerte__icone {
+  margin-top: 2px;
+  color: var(--_ton);
+}
+
+.rp-alerte__corps {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-ecart-xs);
+}
+
+.rp-alerte__titre {
+  margin: 0;
+  font: var(--rp-texte-corps-normal-fort);
+}
+
+.rp-alerte__texte {
+  font: var(--rp-texte-corps-normal);
+}
+
+.rp-alerte__texte > :first-child { margin-top: 0; }
+.rp-alerte__texte > :last-child { margin-bottom: 0; }
+
+/* Bouton Fermer, partagé par Alerte, Notification et Modale. */
+.rp-fermer {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: var(--rp-taille-cible-confort);
+  height: var(--rp-taille-cible-confort);
+  margin: calc(var(--rp-espace-marge-interne-sm) * -1) calc(var(--rp-espace-marge-interne-sm) * -1) 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--rp-bouton-rayon);
+  background: transparent;
+  color: var(--rp-bouton-discret-texte);
+  cursor: pointer;
+}
+
+.rp-fermer:hover {
+  background: var(--rp-bouton-discret-fond-survol);
+}
+
+.rp-fermer:active {
+  background: var(--rp-bouton-discret-fond-presse);
+}
+
+/* Notification : la barre de couleur n'est qu'un renfort, le titre et l'icône portent le ton. */
+.rp-notification {
+  --_ton: var(--rp-notification-ton-info);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--rp-espace-ecart-md);
+  box-sizing: border-box;
+  width: min(24rem, calc(100vw - 2 * var(--rp-espace-marge-interne-md)));
+  padding: var(--rp-notification-marge);
+  border: var(--rp-bordure-epaisseur-defaut) solid var(--rp-notification-bordure);
+  border-left: 4px solid var(--_ton);
+  border-radius: var(--rp-notification-rayon);
+  background: var(--rp-notification-fond);
+  box-shadow: var(--rp-effet-elevation-2);
+  color: var(--rp-texte-defaut);
+  animation: rp-apparition var(--rp-duree-moyenne) var(--rp-courbe-entree);
+}
+
+.rp-notification--succes { --_ton: var(--rp-notification-ton-succes); }
+.rp-notification--avertissement { --_ton: var(--rp-notification-ton-avertissement); }
+.rp-notification--danger { --_ton: var(--rp-notification-ton-danger); }
+
+.rp-notification__icone { margin-top: 2px; color: var(--_ton); }
+.rp-notification__corps { flex: 1; }
+.rp-notification__titre { margin: 0; font: var(--rp-texte-corps-normal-fort); }
+.rp-notification__texte { margin: var(--rp-espace-ecart-xs) 0 0; font: var(--rp-texte-corps-petit); color: var(--rp-texte-attenue); }
+
+.rp-zone-notifications {
+  position: fixed;
+  right: var(--rp-espace-marge-interne-md);
+  bottom: var(--rp-espace-marge-interne-md);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-ecart-sm);
+}
+
+.rp-zone-notifications > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-ecart-sm);
+}
+
+@keyframes rp-apparition {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+/* Indicateur de chargement */
+.rp-chargement {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rp-espace-ecart-sm);
+  color: var(--rp-chargement-texte);
+  font: var(--rp-texte-corps-petit);
+}
+
+.rp-chargement--grand {
+  font: var(--rp-texte-corps-normal);
+}
+
+.rp-chargement__icone {
+  color: var(--rp-chargement-indicateur);
+}
+
+.rp-chargement__libelle--masque {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rp-chargement__libelle--masque {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+}

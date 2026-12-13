@@ -1,0 +1,329 @@
+{
+  "espace": {
+    "marge-interne": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{dimension.4}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-marge-interne-xs"
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimension.8}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-marge-interne-sm"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimension.16}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-marge-interne-md"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimension.24}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-marge-interne-lg"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{dimension.32}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-marge-interne-xl"
+          }
+        }
+      }
+    },
+    "ecart": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "{dimension.4}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-ecart-xs"
+          }
+        }
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimension.8}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-ecart-sm"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimension.12}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-ecart-md"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimension.16}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-ecart-lg"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{dimension.24}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-ecart-xl"
+          }
+        }
+      }
+    },
+    "pile": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimension.16}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-pile-sm"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimension.24}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-pile-md"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimension.32}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-pile-lg"
+          }
+        }
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{dimension.48}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-pile-xl"
+          }
+        }
+      },
+      "section": {
+        "$type": "dimension",
+        "$value": "{dimension.80}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-espace-pile-section"
+          }
+        }
+      }
+    }
+  },
+  "taille": {
+    "cible": {
+      "minimum": {
+        "$type": "dimension",
+        "$value": "{dimension.24}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-cible-minimum"
+          }
+        }
+      },
+      "confort": {
+        "$type": "dimension",
+        "$value": "{dimension.44}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-cible-confort"
+          }
+        }
+      }
+    },
+    "controle": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimension.32}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-controle-sm"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimension.40}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-controle-md"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimension.48}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-controle-lg"
+          }
+        }
+      }
+    },
+    "icone": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{dimension.16}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-icone-sm"
+          }
+        }
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{dimension.20}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-icone-md"
+          }
+        }
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{dimension.24}",
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-taille-icone-lg"
+          }
+        }
+      }
+    }
+  },
+  "rayon": {
+    "aucun": {
+      "$type": "dimension",
+      "$value": "{rayon.0}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-aucun"
+        }
+      }
+    },
+    "discret": {
+      "$type": "dimension",
+      "$value": "{rayon.4}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-discret"
+        }
+      }
+    },
+    "controle": {
+      "$type": "dimension",
+      "$value": "{rayon.8}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-controle"
+        }
+      }
+    },
+    "conteneur": {
+      "$type": "dimension",
+      "$value": "{rayon.12}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-conteneur"
+        }
+      }
+    },
+    "dialogue": {
+      "$type": "dimension",
+      "$value": "{rayon.16}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-dialogue"
+        }
+      }
+    },
+    "pilule": {
+      "$type": "dimension",
+      "$value": "{rayon.9999}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-rayon-pilule"
+        }
+      }
+    }
+  },
+  "bordure": {
+    "epaisseur": {
+      "defaut": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bordure-epaisseur-defaut"
+          }
+        }
+      },
+      "forte": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$extensions": {
+          "fr.repere": {
+            "css": "--rp-bordure-epaisseur-forte"
+          }
+        }
+      }
+    }
+  },
+  "focus": {
+    "epaisseur": {
+      "$type": "dimension",
+      "$value": "{dimension.2}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-focus-epaisseur"
+        }
+      }
+    },
+    "decalage": {
+      "$type": "dimension",
+      "$value": "{dimension.2}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-focus-decalage"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "page": {
+    "marge-x": {
+      "$type": "dimension",
+      "$value": "{dimension.16}",
+      "$description": "Marge latérale du contenu de page.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-marge-x"
+        }
+      }
+    },
+    "marge-haut": {
+      "$type": "dimension",
+      "$value": "{dimension.24}",
+      "$description": "Marge au-dessus du contenu, sous l'en-tête du site.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-marge-haut"
+        }
+      }
+    },
+    "marge-bas": {
+      "$type": "dimension",
+      "$value": "{dimension.48}",
+      "$description": "Marge sous le contenu, avant le pied de page.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-marge-bas"
+        }
+      }
+    },
+    "ecart-sections": {
+      "$type": "dimension",
+      "$value": "{dimension.24}",
+      "$description": "Écart entre le haut de page (fil, étapes, titre) et les colonnes.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-ecart-sections"
+        }
+      }
+    },
+    "ecart-colonnes": {
+      "$type": "dimension",
+      "$value": "{dimension.24}",
+      "$description": "Écart entre colonne principale et colonne latérale (entre elles une fois empilées).",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-ecart-colonnes"
+        }
+      }
+    },
+    "largeur-laterale": {
+      "$type": "dimension",
+      "$value": "{dimension.400}",
+      "$description": "Largeur de la colonne latérale en grand écran. En petit écran la colonne prend toute la largeur : la valeur n'est pas utilisée.",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-page-largeur-laterale"
+        }
+      }
+    }
+  }
+}

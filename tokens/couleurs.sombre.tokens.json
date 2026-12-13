@@ -1,0 +1,433 @@
+{
+  "fond": {
+    "canvas": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-canvas"
+        }
+      }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-surface"
+        }
+      }
+    },
+    "surface-elevee": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.800}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-surface-elevee"
+        }
+      }
+    },
+    "enfonce": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-enfonce"
+        }
+      }
+    },
+    "marque": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-marque"
+        }
+      }
+    },
+    "marque-survol": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.200}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-marque-survol"
+        }
+      }
+    },
+    "marque-presse": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.100}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-marque-presse"
+        }
+      }
+    },
+    "marque-discret": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-marque-discret"
+        }
+      }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{couleur.safran.400}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-accent"
+        }
+      }
+    },
+    "neutre-discret": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.800}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-neutre-discret"
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{couleur.rouge.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-danger"
+        }
+      }
+    },
+    "danger-discret": {
+      "$type": "color",
+      "$value": "{couleur.rouge.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-danger-discret"
+        }
+      }
+    },
+    "succes": {
+      "$type": "color",
+      "$value": "{couleur.vert.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-succes"
+        }
+      }
+    },
+    "succes-discret": {
+      "$type": "color",
+      "$value": "{couleur.vert.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-succes-discret"
+        }
+      }
+    },
+    "avertissement-discret": {
+      "$type": "color",
+      "$value": "{couleur.ambre.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-avertissement-discret"
+        }
+      }
+    },
+    "info-discret": {
+      "$type": "color",
+      "$value": "{couleur.bleu.900}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-info-discret"
+        }
+      }
+    },
+    "desactive": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.800}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-desactive"
+        }
+      }
+    },
+    "voile": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "alpha": 0.698
+      },
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-voile"
+        }
+      }
+    },
+    "danger-survol": {
+      "$type": "color",
+      "$value": "{couleur.rouge.200}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-danger-survol"
+        }
+      }
+    },
+    "marque-discret-presse": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.800}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-marque-discret-presse"
+        }
+      }
+    },
+    "neutre-presse": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-neutre-presse"
+        }
+      }
+    },
+    "danger-presse": {
+      "$type": "color",
+      "$value": "{couleur.rouge.100}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-fond-danger-presse"
+        }
+      }
+    }
+  },
+  "texte": {
+    "defaut": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.50}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-defaut"
+        }
+      }
+    },
+    "attenue": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-attenue"
+        }
+      }
+    },
+    "sur-marque": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-sur-marque"
+        }
+      }
+    },
+    "sur-accent": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-sur-accent"
+        }
+      }
+    },
+    "marque": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-marque"
+        }
+      }
+    },
+    "lien": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-lien"
+        }
+      }
+    },
+    "lien-survol": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.200}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-lien-survol"
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{couleur.rouge.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-danger"
+        }
+      }
+    },
+    "succes": {
+      "$type": "color",
+      "$value": "{couleur.vert.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-succes"
+        }
+      }
+    },
+    "avertissement": {
+      "$type": "color",
+      "$value": "{couleur.ambre.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-avertissement"
+        }
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{couleur.bleu.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-info"
+        }
+      }
+    },
+    "desactive": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.500}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-desactive"
+        }
+      }
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.950}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-inverse"
+        }
+      }
+    },
+    "lien-visite": {
+      "$type": "color",
+      "$value": "{couleur.bleu.200}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-texte-lien-visite"
+        }
+      }
+    }
+  },
+  "bordure": {
+    "defaut": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.700}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-defaut"
+        }
+      }
+    },
+    "forte": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.400}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-forte"
+        }
+      }
+    },
+    "marque": {
+      "$type": "color",
+      "$value": "{couleur.sarcelle.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-marque"
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{couleur.rouge.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-danger"
+        }
+      }
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{couleur.safran.300}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-focus"
+        }
+      }
+    },
+    "desactive": {
+      "$type": "color",
+      "$value": "{couleur.ardoise.700}",
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-bordure-desactive"
+        }
+      }
+    }
+  },
+  "ombre": {
+    "ambiante": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "alpha": 0.4
+      },
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-ombre-ambiante"
+        }
+      }
+    },
+    "portee": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "hex": "#000000",
+        "alpha": 0.6
+      },
+      "$extensions": {
+        "fr.repere": {
+          "css": "--rp-ombre-portee"
+        }
+      }
+    }
+  }
+}
