@@ -1,0 +1,72 @@
+name: Intégration continue
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qualite:
+    name: Lint, types, tests unitaires, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Lint (Oxlint, règles jsx-a11y comprises)
+        run: npm run lint
+      - name: Formatage (Prettier)
+        run: npm run format:check
+      - name: Types
+        run: npm run typecheck
+      - name: Tests unitaires et couverture minimale
+        run: npm run test:couverture
+      - name: Build des jetons et de la bibliothèque
+        run: npm run build
+      - name: Les jetons versionnés sont à jour
+        run: git diff --exit-code -- tokens dist/repere.css
+      - name: Audit des dépendances
+        run: npm audit --audit-level=high
+
+  navigateur:
+    name: Non-régression navigateur (axe, clavier, captures)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Image officielle : mêmes polices et même Chromium que pour les captures de référence.
+    container: mcr.microsoft.com/playwright:v1.66.0-noble
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Accessibilité, clavier et captures
+        run: npx playwright test
+        env:
+          HOME: /root
+      - name: Rapport en cas d’échec
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: rapport-playwright
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

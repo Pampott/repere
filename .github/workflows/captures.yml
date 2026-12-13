@@ -1,0 +1,33 @@
+name: Mettre à jour les captures de référence
+
+# À lancer à la main après un changement visuel voulu : régénère les captures Linux et les committe.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  captures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container: mcr.microsoft.com/playwright:v1.66.0-noble
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npx playwright test visuel --update-snapshots
+        env:
+          HOME: /root
+      - name: Committer les captures
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests-e2e/captures
+          git diff --cached --quiet && echo "Aucune capture modifiée." && exit 0
+          git commit -m "Captures de référence Linux mises à jour"
+          git push

@@ -34,10 +34,18 @@
   transform: translateX(-50%) rotate(45deg);
 }
 
-.rp-infobulle__bulle--haut { bottom: calc(100% + 8px); }
-.rp-infobulle__bulle--haut::after { bottom: -4px; }
-.rp-infobulle__bulle--bas { top: calc(100% + 8px); }
-.rp-infobulle__bulle--bas::after { top: -4px; }
+.rp-infobulle__bulle--haut {
+  bottom: calc(100% + 8px);
+}
+.rp-infobulle__bulle--haut::after {
+  bottom: -4px;
+}
+.rp-infobulle__bulle--bas {
+  top: calc(100% + 8px);
+}
+.rp-infobulle__bulle--bas::after {
+  top: -4px;
+}
 
 /* Pont invisible entre le contrôle et la bulle, pour que le pointeur puisse y passer. */
 .rp-infobulle__bulle::before {
@@ -47,7 +55,9 @@
 }
 
 @keyframes rp-fondu {
-  from { opacity: 0; }
+  from {
+    opacity: 0;
+  }
 }
 
 /* Modale */
@@ -101,5 +111,8 @@
 }
 
 @keyframes rp-apparition-modale {
-  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
 }

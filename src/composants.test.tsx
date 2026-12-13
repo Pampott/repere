@@ -1,6 +1,5 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import axe from 'axe-core';
 import { useState } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 import {
@@ -37,17 +36,11 @@ import {
   ZoneTexte,
   useNotifier,
 } from './index';
-
-/** Lance axe sur le rendu. Les règles de contraste demandent un vrai moteur de rendu : elles sont vérifiées dans le navigateur. */
-async function sansViolation(conteneur: HTMLElement) {
-  const r = await axe.run(conteneur, { rules: { 'color-contrast': { enabled: false }, region: { enabled: false } } });
-  const resume = r.violations.map((v) => `${v.id} : ${v.nodes.map((n) => n.html).join(' | ')}`);
-  expect(resume).toEqual([]);
-}
+import { sansViolation } from './test/axe';
 
 describe('Bouton', () => {
   it('reste focusable et ignore les clics pendant le chargement', async () => {
-    const clic = vi.fn();
+    const clic = vi.fn<() => void>();
     render(
       <Bouton chargement onClick={clic}>
         Envoi en cours…
@@ -207,7 +200,13 @@ describe('Retours', () => {
 describe('Conteneurs', () => {
   it('carte cliquable : un seul lien, sur le titre', async () => {
     const { container } = render(
-      <Carte titre="Rendre un formulaire accessible" surtitre="Guide" texte="Douze points à vérifier." href="/guide" appelAction="Lire le guide" />,
+      <Carte
+        titre="Rendre un formulaire accessible"
+        surtitre="Guide"
+        texte="Douze points à vérifier."
+        href="/guide"
+        appelAction="Lire le guide"
+      />,
     );
     expect(screen.getAllByRole('link')).toHaveLength(1);
     expect(screen.getByRole('link')).toHaveAccessibleName('Rendre un formulaire accessible');

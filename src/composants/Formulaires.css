@@ -142,7 +142,9 @@ select.rp-champ__saisie:hover:not(:disabled):not([aria-invalid='true']) {
   border: var(--rp-bordure-epaisseur-forte) solid var(--rp-champ-bordure);
   background: var(--rp-champ-fond);
   cursor: pointer;
-  transition: background-color var(--rp-duree-rapide) var(--rp-courbe-standard), border-color var(--rp-duree-rapide) var(--rp-courbe-standard);
+  transition:
+    background-color var(--rp-duree-rapide) var(--rp-courbe-standard),
+    border-color var(--rp-duree-rapide) var(--rp-courbe-standard);
 }
 
 .rp-case {
@@ -184,12 +186,20 @@ select.rp-champ__saisie:hover:not(:disabled):not([aria-invalid='true']) {
 
 .rp-radio:checked {
   border-color: var(--rp-selection-fond-coche);
-  background: radial-gradient(circle, var(--rp-selection-fond-coche) 0 calc(var(--rp-selection-taille) / 4), var(--rp-champ-fond) calc(var(--rp-selection-taille) / 4 + 0.5px));
+  background: radial-gradient(
+    circle,
+    var(--rp-selection-fond-coche) 0 calc(var(--rp-selection-taille) / 4),
+    var(--rp-champ-fond) calc(var(--rp-selection-taille) / 4 + 0.5px)
+  );
 }
 
 .rp-radio:checked:hover:not(:disabled) {
   border-color: var(--rp-selection-fond-coche-survol);
-  background: radial-gradient(circle, var(--rp-selection-fond-coche-survol) 0 calc(var(--rp-selection-taille) / 4), var(--rp-champ-fond) calc(var(--rp-selection-taille) / 4 + 0.5px));
+  background: radial-gradient(
+    circle,
+    var(--rp-selection-fond-coche-survol) 0 calc(var(--rp-selection-taille) / 4),
+    var(--rp-champ-fond) calc(var(--rp-selection-taille) / 4 + 0.5px)
+  );
 }
 
 .rp-choix__controle[aria-invalid='true']:not(:checked):not(:indeterminate) {
@@ -207,7 +217,11 @@ select.rp-champ__saisie:hover:not(:disabled):not([aria-invalid='true']) {
 }
 
 .rp-radio:disabled:checked {
-  background: radial-gradient(circle, var(--rp-texte-desactive) 0 calc(var(--rp-selection-taille) / 4), var(--rp-fond-desactive) calc(var(--rp-selection-taille) / 4 + 0.5px));
+  background: radial-gradient(
+    circle,
+    var(--rp-texte-desactive) 0 calc(var(--rp-selection-taille) / 4),
+    var(--rp-fond-desactive) calc(var(--rp-selection-taille) / 4 + 0.5px)
+  );
 }
 
 .rp-choix__controle:disabled ~ .rp-choix__libelle,

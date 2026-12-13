@@ -180,7 +180,12 @@ export interface IndicateurChargementProps {
 }
 
 /** Durée inconnue. Le conteneur porte role="status" ; l'icône est décorative. */
-export function IndicateurChargement({ libelle = 'Chargement en cours…', libelleVisible = true, taille = 'moyen', className }: IndicateurChargementProps) {
+export function IndicateurChargement({
+  libelle = 'Chargement en cours…',
+  libelleVisible = true,
+  taille = 'moyen',
+  className,
+}: IndicateurChargementProps) {
   const tailleIcone = taille === 'petit' ? 'sm' : taille === 'moyen' ? 'md' : 'lg';
   return (
     <div role="status" className={cx('rp-chargement', `rp-chargement--${taille}`, className)}>

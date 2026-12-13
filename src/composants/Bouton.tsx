@@ -23,7 +23,18 @@ export interface BoutonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 /** Déclenche une action. Pour mener ailleurs, utiliser Lien. */
 export const Bouton = forwardRef<HTMLButtonElement, BoutonProps>(function Bouton(
-  { hierarchie = 'principal', taille = 'moyen', iconeAvant, iconeApres, chargement = false, type = 'button', className, onClick, children, ...reste },
+  {
+    hierarchie = 'principal',
+    taille = 'moyen',
+    iconeAvant,
+    iconeApres,
+    chargement = false,
+    type = 'button',
+    className,
+    onClick,
+    children,
+    ...reste
+  },
   ref,
 ) {
   const tailleIcone = taille === 'petit' ? 'sm' : 'md';

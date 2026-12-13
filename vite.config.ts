@@ -16,5 +16,14 @@ export default defineConfig({
     globals: true,
     setupFiles: ['src/test/setup.ts'],
     css: false,
+    include: ['src/**/*.test.{ts,tsx}'],
+    coverage: {
+      provider: 'v8',
+      include: ['src/**/*.{ts,tsx}'],
+      exclude: ['src/test/**', 'src/**/*.test.tsx', 'src/vite-env.d.ts', 'src/index.ts'],
+      reporter: ['text-summary', 'html'],
+      // Seuils juste sous le niveau actuel : une baisse de couverture fait échouer la CI.
+      thresholds: { statements: 90, branches: 80, functions: 85, lines: 92 },
+    },
   },
 });

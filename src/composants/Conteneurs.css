@@ -53,7 +53,9 @@
 }
 
 .rp-carte--cliquable {
-  transition: box-shadow var(--rp-duree-rapide) var(--rp-courbe-standard), border-color var(--rp-duree-rapide) var(--rp-courbe-standard);
+  transition:
+    box-shadow var(--rp-duree-rapide) var(--rp-courbe-standard),
+    border-color var(--rp-duree-rapide) var(--rp-courbe-standard);
 }
 
 .rp-carte--cliquable:hover {
@@ -124,8 +126,12 @@
   color: var(--rp-texte-defaut);
 }
 
-.rp-accordeon__panneau > :first-child { margin-top: 0; }
-.rp-accordeon__panneau > :last-child { margin-bottom: 0; }
+.rp-accordeon__panneau > :first-child {
+  margin-top: 0;
+}
+.rp-accordeon__panneau > :last-child {
+  margin-bottom: 0;
+}
 
 /* Tableau */
 .rp-tableau__defilement {
@@ -168,15 +174,30 @@ th.rp-tableau__cellule {
   font-weight: inherit;
 }
 
-.rp-tableau__cellule--debut { text-align: left; }
-.rp-tableau__cellule--fin { text-align: right; font-variant-numeric: tabular-nums; }
+.rp-tableau__cellule--debut {
+  text-align: left;
+}
+.rp-tableau__cellule--fin {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
 
 /* Bordure et coins arrondis sur le tableau (border-collapse: separate). */
-.rp-tableau__table thead tr:first-child > :first-child { border-top-left-radius: var(--rp-tableau-rayon); }
-.rp-tableau__table thead tr:first-child > :last-child { border-top-right-radius: var(--rp-tableau-rayon); }
-.rp-tableau__table tbody tr:last-child > * { border-bottom: 0; }
-.rp-tableau__table tbody tr:last-child > :first-child { border-bottom-left-radius: var(--rp-tableau-rayon); }
-.rp-tableau__table tbody tr:last-child > :last-child { border-bottom-right-radius: var(--rp-tableau-rayon); }
+.rp-tableau__table thead tr:first-child > :first-child {
+  border-top-left-radius: var(--rp-tableau-rayon);
+}
+.rp-tableau__table thead tr:first-child > :last-child {
+  border-top-right-radius: var(--rp-tableau-rayon);
+}
+.rp-tableau__table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.rp-tableau__table tbody tr:last-child > :first-child {
+  border-bottom-left-radius: var(--rp-tableau-rayon);
+}
+.rp-tableau__table tbody tr:last-child > :last-child {
+  border-bottom-right-radius: var(--rp-tableau-rayon);
+}
 
 /* La bordure est sur la grille du tableau : la légende reste au-dessus, hors du cadre. */
 .rp-tableau__table {
@@ -199,5 +220,9 @@ th.rp-tableau__cellule {
   cursor: pointer;
 }
 
-.rp-tableau__icone-tri { color: var(--rp-tableau-icone-tri); }
-.rp-tableau__icone-tri--actif { color: var(--rp-tableau-icone-tri-actif); }
+.rp-tableau__icone-tri {
+  color: var(--rp-tableau-icone-tri);
+}
+.rp-tableau__icone-tri--actif {
+  color: var(--rp-tableau-icone-tri-actif);
+}

@@ -36,7 +36,12 @@ export function Onglets({ libelle, onglets, selectionne, onChange, className }: 
   const actifs = onglets.filter((o) => !o.desactive);
   const surTouche = (e: KeyboardEvent) => {
     const i = actifs.findIndex((o) => o.id === selectionne);
-    const cibles: Record<string, number> = { ArrowRight: (i + 1) % actifs.length, ArrowLeft: (i - 1 + actifs.length) % actifs.length, Home: 0, End: actifs.length - 1 };
+    const cibles: Record<string, number> = {
+      ArrowRight: (i + 1) % actifs.length,
+      ArrowLeft: (i - 1 + actifs.length) % actifs.length,
+      Home: 0,
+      End: actifs.length - 1,
+    };
     if (!(e.key in cibles)) return;
     e.preventDefault();
     const suivant = actifs[cibles[e.key]];
@@ -45,6 +50,7 @@ export function Onglets({ libelle, onglets, selectionne, onChange, className }: 
   };
   return (
     <div className={cx('rp-onglets', className)}>
+      {/* oxlint-disable-next-line jsx-a11y/interactive-supports-focus, jsx-a11y/no-noninteractive-element-interactions -- motif APG : clavier délégué, les onglets eux-mêmes sont focusables (tabindex itinérant) */}
       <div role="tablist" aria-label={libelle} className="rp-onglets__liste" onKeyDown={surTouche}>
         {onglets.map((o) => {
           const actif = o.id === selectionne;
@@ -104,6 +110,7 @@ export function FilAriane({ niveaux, className }: { niveaux: NiveauFilAriane[]; 
         {niveaux.map((n, i) => {
           const courant = i === niveaux.length - 1;
           return (
+            // oxlint-disable-next-line react/no-array-index-key -- le même libellé peut revenir à deux niveaux
             <li key={`${n.libelle}-${i}`} className="rp-fil-ariane__niveau">
               {courant ? (
                 <span aria-current="page" className="rp-fil-ariane__courant">
@@ -194,7 +201,7 @@ export interface PaginationProps {
 function pagesAffichees(courante: number, total: number, voisines: number): Array<number | 'ellipse'> {
   const pages = new Set([1, total]);
   for (let n = courante - voisines; n <= courante + voisines; n++) if (n >= 1 && n <= total) pages.add(n);
-  const triees = [...pages].sort((a, b) => a - b);
+  const triees = [...pages].toSorted((a, b) => a - b);
   const sortie: Array<number | 'ellipse'> = [];
   triees.forEach((n, i) => {
     if (i > 0 && n - triees[i - 1] > 1) sortie.push('ellipse');
@@ -221,6 +228,7 @@ export function Pagination({ pageCourante, nombrePages, lienPage, voisines = 1, 
         )}
         {pagesAffichees(pageCourante, nombrePages, voisines).map((p, i) =>
           p === 'ellipse' ? (
+            // oxlint-disable-next-line react/no-array-index-key -- au plus deux ellipses, liste recalculée en entier
             <li key={`e${i}`} aria-hidden="true" className="rp-pagination__ellipse">
               …
             </li>
@@ -228,13 +236,11 @@ export function Pagination({ pageCourante, nombrePages, lienPage, voisines = 1, 
             <li key={p}>
               {p === pageCourante ? (
                 <span aria-current="page" className="rp-pagination__lien rp-pagination__lien--courante">
-                  <span className="rp-visuellement-masque">Page</span>{' '}
-                  {p}
+                  <span className="rp-visuellement-masque">Page</span> {p}
                 </span>
               ) : (
                 <a href={lienPage(p)} className="rp-pagination__lien rp-focusable">
-                  <span className="rp-visuellement-masque">Page</span>{' '}
-                  {p}
+                  <span className="rp-visuellement-masque">Page</span> {p}
                 </a>
               )}
             </li>

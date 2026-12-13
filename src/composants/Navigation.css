@@ -189,12 +189,20 @@
   background: var(--rp-etapes-ligne-terminee);
 }
 
-.rp-etapes--compact .rp-etapes__liste { display: none; }
-.rp-etapes--compact .rp-etapes__compact { display: block; }
+.rp-etapes--compact .rp-etapes__liste {
+  display: none;
+}
+.rp-etapes--compact .rp-etapes__compact {
+  display: block;
+}
 
 @media (max-width: 29.99rem) {
-  .rp-etapes--auto .rp-etapes__liste { display: none; }
-  .rp-etapes--auto .rp-etapes__compact { display: block; }
+  .rp-etapes--auto .rp-etapes__liste {
+    display: none;
+  }
+  .rp-etapes--auto .rp-etapes__compact {
+    display: block;
+  }
 }
 
 /* Pagination */

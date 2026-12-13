@@ -5,7 +5,15 @@ import './base.css';
 export { Icone, icones, type NomIcone, type IconeProps } from './outils/Icone';
 export { VisuellementMasque } from './outils/VisuellementMasque';
 
-export { Bouton, BoutonIcone, Lien, type BoutonProps, type BoutonIconeProps, type LienProps, type HierarchieBouton } from './composants/Bouton';
+export {
+  Bouton,
+  BoutonIcone,
+  Lien,
+  type BoutonProps,
+  type BoutonIconeProps,
+  type LienProps,
+  type HierarchieBouton,
+} from './composants/Bouton';
 export {
   ChampTexte,
   ZoneTexte,

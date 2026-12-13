@@ -1,6 +1,14 @@
 import { StrictMode, useState } from 'react';
 import type { ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
+// Polices hébergées avec la démo (pas de requête vers un service tiers, captures stables).
+import '@fontsource/fraunces/600.css';
+import '@fontsource/atkinson-hyperlegible-next/400.css';
+import '@fontsource/atkinson-hyperlegible-next/500.css';
+import '@fontsource/atkinson-hyperlegible-next/600.css';
+import '@fontsource/atkinson-hyperlegible-next/700.css';
+import '@fontsource/atkinson-hyperlegible-mono/400.css';
+import '@fontsource/atkinson-hyperlegible-mono/600.css';
 import '../dist/repere.css';
 import {
   Accordeon,
@@ -70,7 +78,7 @@ function DemoTableau() {
     setTri({ cle, sens });
     setAnnonce(`Trié par ${libelle}, ordre ${sens}`);
   };
-  const triees = [...lignes].sort((a, b) => {
+  const triees = lignes.toSorted((a, b) => {
     const r = tri.cle === 'article' ? a.article.localeCompare(b.article, 'fr') : a.quantite - b.quantite;
     return tri.sens === 'croissant' ? r : -r;
   });
@@ -107,10 +115,18 @@ function DemoNotifications() {
   const notifier = useNotifier();
   return (
     <div className="demo-ligne">
-      <Bouton hierarchie="secondaire" onClick={() => notifier({ ton: 'succes', titre: 'Commande envoyée', texte: 'Vous recevrez un e-mail de confirmation.' })}>
+      <Bouton
+        hierarchie="secondaire"
+        onClick={() => notifier({ ton: 'succes', titre: 'Commande envoyée', texte: 'Vous recevrez un e-mail de confirmation.' })}
+      >
         Notification Succès
       </Bouton>
-      <Bouton hierarchie="secondaire" onClick={() => notifier({ ton: 'danger', titre: 'Erreur : paiement refusé', texte: 'La notification Danger reste jusqu’à sa fermeture.' })}>
+      <Bouton
+        hierarchie="secondaire"
+        onClick={() =>
+          notifier({ ton: 'danger', titre: 'Erreur : paiement refusé', texte: 'La notification Danger reste jusqu’à sa fermeture.' })
+        }
+      >
         Notification Danger
       </Bouton>
     </div>
@@ -119,7 +135,9 @@ function DemoNotifications() {
 
 function Demo() {
   const [sombre, setSombre] = useState(
-    () => document.documentElement.dataset.theme === 'sombre' || (!document.documentElement.dataset.theme && window.matchMedia('(prefers-color-scheme: dark)').matches),
+    () =>
+      document.documentElement.dataset.theme === 'sombre' ||
+      (!document.documentElement.dataset.theme && window.matchMedia('(prefers-color-scheme: dark)').matches),
   );
   const [envoi, setEnvoi] = useState(false);
   const [quantite, setQuantite] = useState(2);
@@ -180,7 +198,11 @@ function Demo() {
                 </Infobulle>
               </div>
               <p className="demo-texte">
-                <Lien href="#boutons">Lire la documentation</Lien> ou <Lien href="https://www.w3.org/WAI/ARIA/apg/" nouvelleFenetre>le guide APG du W3C</Lien>.
+                <Lien href="#boutons">Lire la documentation</Lien> ou{' '}
+                <Lien href="https://www.w3.org/WAI/ARIA/apg/" nouvelleFenetre>
+                  le guide APG du W3C
+                </Lien>
+                .
               </p>
             </Section>
 
@@ -228,7 +250,11 @@ function Demo() {
                   <BoutonRadio name="contact" value="tel" libelle="Par téléphone" />
                   <BoutonRadio name="contact" value="courrier" libelle="Par courrier" />
                 </GroupeDeChamps>
-                <GroupeDeChamps legende="Centres d’intérêt" aide="Plusieurs réponses possibles." erreur={erreurs ? 'Choisissez au moins un centre d’intérêt.' : undefined}>
+                <GroupeDeChamps
+                  legende="Centres d’intérêt"
+                  aide="Plusieurs réponses possibles."
+                  erreur={erreurs ? 'Choisissez au moins un centre d’intérêt.' : undefined}
+                >
                   <CaseACocher name="interets" value="nouveautes" libelle="Nouveautés" />
                   <CaseACocher name="interets" value="promotions" libelle="Promotions" />
                   <CaseACocher name="interets" value="conseils" libelle="Conseils d’entretien" />
@@ -278,7 +304,13 @@ function Demo() {
 
             <Section id="conteneurs" titre="Conteneurs">
               <div className="demo-grille">
-                <Carte surtitre="Guide" titre="Rendre un formulaire accessible" texte="Libellés, erreurs, ordre de tabulation : les douze points à vérifier." href="#conteneurs" appelAction="Lire le guide" />
+                <Carte
+                  surtitre="Guide"
+                  titre="Rendre un formulaire accessible"
+                  texte="Libellés, erreurs, ordre de tabulation : les douze points à vérifier."
+                  href="#conteneurs"
+                  appelAction="Lire le guide"
+                />
                 <Carte surtitre="Guide" titre="Lire un audit RGAA" texte="Comprendre les critères et prioriser les corrections.">
                   <p className="demo-texte">
                     <Lien href="#conteneurs">Lire la documentation</Lien>

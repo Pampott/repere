@@ -11,5 +11,14 @@ if (typeof HTMLDialogElement !== 'undefined' && !HTMLDialogElement.prototype.sho
   };
   HTMLDialogElement.prototype.close = function close(this: HTMLDialogElement) {
     this.removeAttribute('open');
+    this.dispatchEvent(new Event('close'));
   };
+  // Comme les navigateurs : Échap dans une fenêtre modale ouverte émet « cancel », puis ferme si rien ne l'empêche.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const ouverte = [...document.querySelectorAll('dialog[open]')].pop();
+    if (!(ouverte instanceof HTMLDialogElement)) return;
+    const annulation = new Event('cancel', { cancelable: true });
+    if (ouverte.dispatchEvent(annulation)) ouverte.close();
+  });
 }

@@ -108,15 +108,23 @@ export function Accordeon({ children, className }: { children: ReactNode; classN
   const surTouche = (e: KeyboardEvent<HTMLDivElement>) => {
     const cible = e.target as HTMLElement;
     if (!cible.classList.contains('rp-accordeon__declencheur')) return;
-    const boutons = Array.from(ref.current?.querySelectorAll<HTMLButtonElement>(':scope > .rp-accordeon__element > * > .rp-accordeon__declencheur') ?? []);
+    const boutons = Array.from(
+      ref.current?.querySelectorAll<HTMLButtonElement>(':scope > .rp-accordeon__element > * > .rp-accordeon__declencheur') ?? [],
+    );
     const i = boutons.indexOf(cible as HTMLButtonElement);
-    const cibles: Record<string, number> = { ArrowDown: (i + 1) % boutons.length, ArrowUp: (i - 1 + boutons.length) % boutons.length, Home: 0, End: boutons.length - 1 };
+    const cibles: Record<string, number> = {
+      ArrowDown: (i + 1) % boutons.length,
+      ArrowUp: (i - 1 + boutons.length) % boutons.length,
+      Home: 0,
+      End: boutons.length - 1,
+    };
     if (e.key in cibles) {
       e.preventDefault();
       boutons[cibles[e.key]]?.focus();
     }
   };
   return (
+    // oxlint-disable-next-line jsx-a11y/no-static-element-interactions -- motif APG : flèches déléguées, les déclencheurs sont des <button>
     <div ref={ref} className={cx('rp-accordeon', className)} onKeyDown={surTouche}>
       {children}
     </div>
@@ -185,6 +193,7 @@ export function Tableau({ legende, legendeVisible = true, annonceTri, children, 
   const idLegende = `${useId()}-legende`;
   return (
     <div className={cx('rp-tableau', className)}>
+      {/* oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- zone qui défile : focusable pour défiler au clavier (WCAG 2.1.1) */}
       <div className="rp-tableau__defilement rp-focusable" role="region" aria-labelledby={idLegende} tabIndex={0}>
         <table className="rp-tableau__table">
           <caption id={idLegende} className={cx('rp-tableau__legende', !legendeVisible && 'rp-visuellement-masque')}>

@@ -335,6 +335,7 @@ export function Interrupteur({ libelle, active, onChange, desactive, id: idFourn
       <label htmlFor={id} className="rp-choix__libelle">
         {libelle}
       </label>
+      {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label -- nommé par le <label htmlFor> ci-dessus */}
       <button
         id={id}
         type="button"
@@ -369,7 +370,18 @@ export interface SelecteurQuantiteProps {
 }
 
 /** Deux boutons et un champ toujours saisissable. Le changement est annoncé dans une région polie. */
-export function SelecteurQuantite({ libelle = 'Quantité', article, valeur, onChange, min = 1, max = 99, desactive, name, id: idFourni, className }: SelecteurQuantiteProps) {
+export function SelecteurQuantite({
+  libelle = 'Quantité',
+  article,
+  valeur,
+  onChange,
+  min = 1,
+  max = 99,
+  desactive,
+  name,
+  id: idFourni,
+  className,
+}: SelecteurQuantiteProps) {
   const { id } = useIdsChamp(idFourni);
   const [annonce, setAnnonce] = useState('');
   const changer = (v: number) => {

@@ -19,7 +19,14 @@ export interface GabaritPageProps {
  * Page de tâche : un haut puis deux colonnes côte à côte en grand écran, empilées en petit écran.
  * Marges et écarts viennent de la collection Mise en page (--rp-page-*).
  */
-export function GabaritPage({ haut, principal, lateral, libelleLateral = 'Récapitulatif', idPrincipal = 'contenu', className }: GabaritPageProps) {
+export function GabaritPage({
+  haut,
+  principal,
+  lateral,
+  libelleLateral = 'Récapitulatif',
+  idPrincipal = 'contenu',
+  className,
+}: GabaritPageProps) {
   return (
     <main id={idPrincipal} tabIndex={-1} className={cx('rp-gabarit', lateral ? 'rp-gabarit--colonnes' : undefined, className)}>
       {haut && <div className="rp-gabarit__haut">{haut}</div>}

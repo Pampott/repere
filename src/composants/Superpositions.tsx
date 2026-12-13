@@ -80,7 +80,18 @@ export interface ModaleProps {
  * Motif WAI-ARIA Dialog, avec <dialog> et showModal() : le reste de la page devient inerte,
  * le focus reste dans la fenêtre, Échap la ferme. À la fermeture, le focus revient au déclencheur.
  */
-export function Modale({ ouverte, onFermer, titre, texte, children, type = 'standard', actionPrincipale, onActionPrincipale, libelleAnnuler = 'Annuler', focusInitial }: ModaleProps) {
+export function Modale({
+  ouverte,
+  onFermer,
+  titre,
+  texte,
+  children,
+  type = 'standard',
+  actionPrincipale,
+  onActionPrincipale,
+  libelleAnnuler = 'Annuler',
+  focusInitial,
+}: ModaleProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const annuler = useRef<HTMLButtonElement>(null);
   const declencheur = useRef<Element | null>(null);
