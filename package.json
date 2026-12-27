@@ -31,6 +31,7 @@
     "build:jetons": "npm run tokens && npm run build:css",
     "build:lib": "vite build && tsc -p tsconfig.build.json",
     "build": "npm run build:jetons && npm run build:lib",
+    "prepare": "npm run build:lib",
     "dev": "vite --config vite.demo.config.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
