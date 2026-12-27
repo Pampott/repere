@@ -4,7 +4,8 @@ English · [Français](README.fr.md)
 
 An accessible design system, from Figma variables to tested React components. Design tokens follow the W3C Design Tokens format (DTCG), components target WCAG 2.2 AA and RGAA 4.1, the French accessibility standard.
 
-- Live demo (in French): https://pampott.github.io/repere/
+- Storybook (in French): https://pampott.github.io/repere/storybook/
+- Demo page (in French): https://pampott.github.io/repere/
 - License: MIT
 
 _Repère_ is French for "landmark", the page regions that screen reader users jump between.
@@ -92,6 +93,7 @@ The [French README](README.fr.md#jetons) describes each token file, the naming r
 | Static checks | Oxlint with the jsx-a11y rules, Prettier, TypeScript                                                                  |
 | Unit tests    | Behaviour, keyboard, accessible names and axe-core with Vitest, with a minimum coverage                               |
 | Accessibility | axe-core against WCAG 2.2 AA in Chromium, contrast included, in both themes, with form errors shown and a dialog open |
+| Storybook     | Every story renders without errors or WCAG 2.2 AA violations found by axe-core, in both themes                        |
 | Keyboard      | Skip link, visible focus, focus trap in the dialog, tabs, table                                                       |
 | Layout        | No horizontal scrolling at 375 px, reduced motion respected                                                           |
 | Visual        | Screenshots of each section compared with reference images                                                            |
@@ -107,4 +109,4 @@ npm install
 npm run dev
 ```
 
-The demo page runs at http://localhost:5186. Browser tests need Chromium once: `npx playwright install chromium`.
+The demo page runs at http://localhost:5186. `npm run storybook` opens Storybook at http://localhost:6006. Browser tests need Chromium once: `npx playwright install chromium`.

@@ -4,6 +4,7 @@
 
 Système de design Repère : jetons et composants React accessibles, tirés du fichier Figma.
 
+- Storybook : https://pampott.github.io/repere/storybook/
 - Démonstration : https://pampott.github.io/repere/
 - Licence : MIT
 
@@ -44,12 +45,14 @@ Le contrat d'accessibilité de chaque composant (élément, clavier, annonce) su
    - axe WCAG 2.2 AA, contraste compris, en thème clair et sombre, formulaire en erreur et modale ouverte ;
    - clavier : lien d'évitement, focus visible, piège de focus de la modale, onglets, tableau ;
    - pas de défilement horizontal, mouvement réduit respecté ;
+   - Storybook : chaque story s'affiche sans erreur ni violation axe WCAG 2.2 AA, en thème clair et sombre ;
    - captures d'écran de chaque section et de chaque état, comparées aux captures de référence.
 
 Les captures de référence dépendent du système. Celles de Linux (`tests-e2e/captures/**/*-linux.png`) sont versionnées et servent à la CI. Celles de macOS restent locales (`npm run test:e2e:maj` les crée). Après un changement visuel voulu, lancer le workflow « Mettre à jour les captures de référence » dans l'onglet Actions de GitHub : il régénère les captures Linux et les committe.
 
 GitHub Actions lance la pipeline à chaque push sur `main` et à chaque pull request (`.github/workflows/ci.yml`), avec un audit des dépendances. Les actions sont épinglées par empreinte de commit. Dependabot propose les mises à jour chaque semaine.
 
+- `npm run storybook` : Storybook, avec les états, les propriétés et le code de chaque composant (http://localhost:6006). `npm run build:storybook` le construit dans `dist/storybook`.
 - `npm run dev` : page de démonstration de tous les composants (http://localhost:5186), thème clair ou sombre.
 
 ## Jetons

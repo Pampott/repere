@@ -1,0 +1,77 @@
+/* Habillage des stories : fond et texte viennent des jetons, pour suivre le thème choisi. */
+.sb-repere {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--rp-espace-marge-interne-lg);
+  background: var(--rp-fond-canvas);
+  color: var(--rp-texte-defaut);
+  font: var(--rp-texte-corps-normal);
+}
+
+/* Story seule : le fond couvre toute la page. Dans la documentation, il suit la hauteur de l'exemple. */
+.sb-repere--seule {
+  min-height: 100vh;
+}
+
+.sb-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rp-espace-ecart-md);
+}
+
+.sb-pile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rp-espace-pile-sm);
+}
+
+.sb-cadre {
+  max-width: 100%;
+}
+
+.sb-cadre--large {
+  width: 48rem;
+}
+
+.sb-cadre--plein {
+  width: 100%;
+}
+
+.sb-etroit {
+  width: 32rem;
+  max-width: 100%;
+}
+
+.sb-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: var(--rp-espace-ecart-md);
+  margin: 0 0 var(--rp-espace-pile-md);
+  padding: 0;
+  list-style: none;
+}
+
+.sb-pastille {
+  height: 3.5rem;
+  border: 1px solid var(--rp-bordure-forte);
+  border-radius: var(--rp-rayon-controle);
+}
+
+.sb-code {
+  font: var(--rp-texte-code);
+  overflow-wrap: anywhere;
+}
+
+.sb-titre {
+  margin: 0 0 var(--rp-espace-pile-sm);
+  font: var(--rp-texte-titre-3);
+}
+
+.sb-barre {
+  height: 1rem;
+  background: var(--rp-fond-marque);
+}
