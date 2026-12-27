@@ -1,108 +1,110 @@
 # Repère
 
-Système de design Repère : jetons et composants React accessibles, tirés du fichier Figma.
+English · [Français](README.fr.md)
 
-- Démonstration : https://pampott.github.io/repere/
-- Paquet : https://www.npmjs.com/package/repere
-- Licence : MIT
+An accessible design system, from Figma variables to tested React components. Design tokens follow the W3C Design Tokens format (DTCG), components target WCAG 2.2 AA and RGAA 4.1, the French accessibility standard.
+
+- Live demo (in French): https://pampott.github.io/repere/
+- License: MIT
+
+_Repère_ is French for "landmark", the page regions that screen reader users jump between.
+
+## What is inside
+
+- **Tokens exported from Figma.** One script reads the Figma variables, the build turns them into DTCG files and CSS variables, and fails if a name shown in Figma is missing from the CSS.
+- **Light and dark themes**, two screen widths and reduced motion, all driven by the tokens.
+- **React components in TypeScript**, one per Figma component, for React 18 and 19.
+- **Accessibility written into the API.** An icon button does not compile without an accessible name. A loading button stays focusable, so keyboard focus is never lost.
+- **Regression checks in CI**: axe-core, keyboard scenarios and screenshots in a real browser, in both themes, on desktop and mobile widths.
+
+## Installation
+
+Repère is not published on npm. Install it from GitHub; the library is built during installation (Node 22 or later):
 
 ```bash
-npm install repere react react-dom lucide-react
+npm install github:Pampott/repere react react-dom lucide-react
 ```
 
-## Composants React
+The build runs through the `prepare` script, so it is skipped with `--ignore-scripts`, and npm may ask you to allow it. To pin a version, add a commit hash: `github:Pampott/repere#<commit>`.
 
-`npm run build:lib` écrit `dist/lib/repere.js`, `dist/lib/repere.css` et les types. React 18 ou 19 et `lucide-react` sont des dépendances de pair.
+## Usage
 
 ```tsx
-import 'repere/jetons.css'; // variables --rp-*
-import 'repere/repere.css'; // styles des composants
+import 'repere/jetons.css'; // --rp-* variables
+import 'repere/repere.css'; // component styles
 import { Bouton, ChampTexte } from 'repere';
+
+export function Newsletter({ error }: { error?: string }) {
+  return (
+    <form>
+      <ChampTexte libelle="Email" type="email" autoComplete="email" obligatoire erreur={error} />
+      <Bouton type="submit">Subscribe</Bouton>
+    </form>
+  );
+}
 ```
 
-Un composant React par composant Figma, avec le nom Figma sans accent : `Bouton`, `BoutonIcone`, `Lien`, `ChampTexte`, `ZoneTexte`, `ListeDeroulante`, `CaseACocher`, `BoutonRadio`, `GroupeDeChamps`, `Interrupteur`, `SelecteurQuantite`, `RecapitulatifErreurs`, `Badge`, `Alerte`, `Notification` et `ZoneNotifications` (avec `useNotifier`), `IndicateurChargement`, `Carte`, `Accordeon` et `ElementAccordeon`, `Tableau` avec `CelluleEntete` et `CelluleDonnees`, `Onglets`, `FilAriane`, `Etapes`, `Pagination`, `LienEvitement`, `Infobulle`, `Modale`, `GabaritPage`, `BarreActions`, `Icone`. Les propriétés reprennent celles de Figma (`hierarchie`, `taille`, `ton`…). Les états Survol, Focus et Pressé sont des pseudo-classes CSS, pas des propriétés.
+Fonts are not bundled: load Fraunces, Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono in your page.
 
-Le contrat d'accessibilité de chaque composant (élément, clavier, annonce) suit sa fiche de la page Fiches accessibilité du fichier Figma.
+The dark theme follows the system preference. To force a theme, set `data-theme="sombre"` (dark) or `data-theme="clair"` (light) on `<html>`.
 
-### Qualité et non-régression
+## Why are the names in French?
 
-`npm run verifier` enchaîne tout ce que vérifie la CI, dans cet ordre :
+Repère was designed in French, and the code uses the same names as the Figma file, without accents. A designer and a developer therefore use one word for one thing. Some built-in texts, such as button labels and error counts, are in French too.
 
-1. `npm run lint` : Oxlint, avertissements bloquants, règles TypeScript, React, hooks et jsx-a11y. Chaque exception est commentée dans le code avec sa raison.
-2. `npm run format:check` : Prettier.
-3. `npm run typecheck`.
-4. `npm run test:couverture` : tests Vitest (comportement, clavier, noms accessibles, axe-core) avec une couverture minimale imposée (`vite.config.ts`).
-5. `npm run build` : jetons et bibliothèque. En CI, les jetons versionnés doivent être identiques à ceux que produit le build.
-6. `npm run test:e2e` : Playwright dans Chromium, en bureau et en mobile (375 px), sur la page de démonstration :
-   - axe WCAG 2.2 AA, contraste compris, en thème clair et sombre, formulaire en erreur et modale ouverte ;
-   - clavier : lien d'évitement, focus visible, piège de focus de la modale, onglets, tableau ;
-   - pas de défilement horizontal, mouvement réduit respecté ;
-   - captures d'écran de chaque section et de chaque état, comparées aux captures de référence.
+| English                         | Repère                                             |
+| ------------------------------- | -------------------------------------------------- |
+| Button, icon button, link       | `Bouton`, `BoutonIcone`, `Lien`                    |
+| Text field, text area, select   | `ChampTexte`, `ZoneTexte`, `ListeDeroulante`       |
+| Checkbox, radio, fieldset       | `CaseACocher`, `BoutonRadio`, `GroupeDeChamps`     |
+| Switch, quantity stepper        | `Interrupteur`, `SelecteurQuantite`                |
+| Error summary                   | `RecapitulatifErreurs`                             |
+| Badge, alert, loading indicator | `Badge`, `Alerte`, `IndicateurChargement`          |
+| Toast and toast region          | `Notification`, `ZoneNotifications`, `useNotifier` |
+| Card, accordion                 | `Carte`, `Accordeon`, `ElementAccordeon`           |
+| Table, header cell, data cell   | `Tableau`, `CelluleEntete`, `CelluleDonnees`       |
+| Tabs, breadcrumb, steps         | `Onglets`, `FilAriane`, `Etapes`                   |
+| Pagination, skip link           | `Pagination`, `LienEvitement`                      |
+| Tooltip, dialog                 | `Infobulle`, `Modale`                              |
+| Page template, action bar, icon | `GabaritPage`, `BarreActions`, `Icone`             |
 
-Les captures de référence dépendent du système. Celles de Linux (`tests-e2e/captures/**/*-linux.png`) sont versionnées et servent à la CI. Celles de macOS restent locales (`npm run test:e2e:maj` les crée). Après un changement visuel voulu, lancer le workflow « Mettre à jour les captures de référence » dans l'onglet Actions de GitHub : il régénère les captures Linux et les committe.
+Common props: `libelle` (label), `aide` (hint), `erreur` (error), `obligatoire` (required), `hierarchie` (variant), `taille` (size), `chargement` (loading).
 
-GitHub Actions lance la pipeline à chaque push sur `main` et à chaque pull request (`.github/workflows/ci.yml`), avec un audit des dépendances. Les actions sont épinglées par empreinte de commit. Dependabot propose les mises à jour chaque semaine.
-
-- `npm run dev` : page de démonstration de tous les composants (http://localhost:5186), thème clair ou sombre.
-
-## Jetons
-
-Export des variables et des styles du fichier Figma Repère au format W3C Design Tokens (spécification DTCG 2025.10), et leur compilation en variables CSS avec Style Dictionary.
-
-## Fichiers
-
-Un fichier par collection, et un par mode quand la collection en a plusieurs :
-
-| Fichier                                                                        | Contenu                                                                       |
-| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- |
-| `primitives.tokens.json`                                                       | Rampes de couleur, dimensions, rayons, polices                                |
-| `couleurs.clair.tokens.json`, `couleurs.sombre.tokens.json`                    | Couleurs sémantiques, un fichier par thème                                    |
-| `espacement-et-forme.tokens.json`                                              | Marges, écarts, tailles, rayons, focus                                        |
-| `typographie.grand-ecran.tokens.json`, `typographie.petit-ecran.tokens.json`   | Tailles et interlignes par largeur d'écran                                    |
-| `mise-en-page.grand-ecran.tokens.json`, `mise-en-page.petit-ecran.tokens.json` | Marges et écarts de page, largeur de la colonne latérale, par largeur d'écran |
-| `composants.tokens.json`                                                       | Jetons de composants, alias des jetons sémantiques                            |
-| `mouvement.standard.tokens.json`, `mouvement.reduit.tokens.json`               | Durées et courbes ; le mode réduit sert sous `prefers-reduced-motion`         |
-| `styles.tokens.json`                                                           | Styles de texte (`typography`) et d'effet (`shadow`)                          |
-
-Pour un thème complet, charger : primitives, un fichier couleurs, espacement-et-forme, un fichier typographie et le fichier mise-en-page de la même largeur d'écran, composants, un fichier mouvement, styles. Les références (`{fond.surface}`) se résolvent dans les 8 combinaisons possibles : l'export le vérifie à chaque passage.
-
-## Variables CSS
-
-`npm run build:jetons` régénère les fichiers DTCG puis `dist/repere.css` ; `npm run build:css` seul écrit `dist/repere.css`, en quatre couches :
-
-| Couche                                                      | Déclenchement                                                                               |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Valeurs par défaut (clair, grand écran, mouvement standard) | `:root`                                                                                     |
-| Thème sombre                                                | `<html data-theme="sombre">`, ou la préférence système quand `data-theme` n'est pas `clair` |
-| Petit écran (typographie et mise en page)                   | `@media (max-width: 47.99rem)`                                                              |
-| Mouvement réduit                                            | `@media (prefers-reduced-motion: reduce)` : durées à `0s`, courbes linéaires                |
-
-Chaque couche ne redéfinit que ses propres jetons. Les jetons sémantiques et de composants restent des `var()` vers les niveaux inférieurs : changer de thème change donc tout ce qui en dépend.
-
-Poser `data-theme` sur `<html>` et pas sur un élément intérieur : une propriété personnalisée qui contient un `var()` est calculée là où elle est déclarée (`:root`), puis héritée telle quelle. Un `data-theme` posé plus bas ne changerait que les primitives, pas les jetons qui les citent.
-
-Les polices ne sont pas embarquées : la page charge Fraunces, Atkinson Hyperlegible Next et Atkinson Hyperlegible Mono.
-
-## Noms
-
-Le nom CSS d'un jeton est celui que Figma affiche en Dev Mode (la syntaxe de code WEB de la variable). L'export le recopie dans `$extensions['fr.repere'].css`, et le build l'utilise tel quel. La règle générale est le chemin préfixé par `--rp-` (`fond.surface` donne `--rp-fond-surface`). Les primitives ont des noms plus courts : `--rp-sarcelle-600`, `--rp-police-sans`, `--rp-taille-16`. Les styles, qui n'ont pas de syntaxe de code dans Figma, suivent la règle générale : `--rp-texte-corps-normal`, `--rp-effet-focus-anneau`.
-
-Le build échoue si un nom montré par Figma manque dans le CSS, ou si un `var()` du CSS ne renvoie à rien.
-
-## Notes
-
-- Les couleurs suivent le format objet de la spécification (`colorSpace`, `components`, `alpha`, `hex`), les dimensions et les durées le format `{ value, unit }`. Style Dictionary 4 ne lit pas ces objets (il écrit `[object Object]`) : il faut la version 5.
-- Figma range les effets du bas vers le haut, CSS et DTCG du haut vers le bas. L'export inverse l'ordre des ombres : sans cela, l'anneau de focus de 4 px recouvrirait l'espacement de 2 px qui le rend lisible sur un fond de marque.
-- Dans `styles.tokens.json`, l'interligne est un ratio et l'espacement des lettres un nombre de pixels, calculés sur les valeurs Grand écran. Le raccourci CSS `font` ne porte pas l'espacement des lettres : Style Dictionary le signale par un avertissement, c'est attendu.
-
-## Régénérer
-
-1. Dans le fichier Figma, exécuter `figma/lecture-variables.js` (console de plugin, ou outil `use_figma` du serveur MCP Figma) et enregistrer le JSON obtenu dans `tokens/.figma-dump.json`.
-2. Puis :
+## From Figma to CSS
 
 ```
+Figma variables
+  → figma/lecture-variables.js   reads them into tokens/.figma-dump.json
+  → npm run tokens               writes the DTCG files, one per collection and mode
+  → npm run build:css            compiles them to dist/repere.css with Style Dictionary
+```
+
+Tokens have three levels: primitives (`--rp-sarcelle-600`), semantic tokens (`--rp-fond-surface`) and component tokens. The last two stay as `var()` references in the CSS, so changing the theme updates everything that depends on it. Reading the variables from Figma is a manual step; everything after it is scripted, and CI fails if the committed tokens differ from the build output.
+
+The [French README](README.fr.md#jetons) describes each token file, the naming rules and the CSS layers.
+
+## Quality checks
+
+`npm run verifier` runs the same checks as CI:
+
+| Check         | What it covers                                                                                                        |
+| ------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Static checks | Oxlint with the jsx-a11y rules, Prettier, TypeScript                                                                  |
+| Unit tests    | Behaviour, keyboard, accessible names and axe-core with Vitest, with a minimum coverage                               |
+| Accessibility | axe-core against WCAG 2.2 AA in Chromium, contrast included, in both themes, with form errors shown and a dialog open |
+| Keyboard      | Skip link, visible focus, focus trap in the dialog, tabs, table                                                       |
+| Layout        | No horizontal scrolling at 375 px, reduced motion respected                                                           |
+| Visual        | Screenshots of each section compared with reference images                                                            |
+
+Automated checks find only part of accessibility problems. They do not replace testing with a screen reader.
+
+## Development
+
+```bash
+git clone https://github.com/Pampott/repere.git
+cd repere
 npm install
-npm run build:jetons
+npm run dev
 ```
 
-`npm run build` enchaîne l'export DTCG (`npm run tokens`) et le CSS (`npm run build:css`).
+The demo page runs at http://localhost:5186. Browser tests need Chromium once: `npx playwright install chromium`.
