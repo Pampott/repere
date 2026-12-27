@@ -22,7 +22,8 @@ for (const theme of ['clair', 'sombre'] as Theme[]) {
     page.on('pageerror', (e) => defauts.push(`${courante} : ${e.message}`));
     for (const { id } of stories) {
       courante = id;
-      await page.goto(`/iframe.html?id=${id}&viewMode=story&globals=theme:${theme}`);
+      // a11y.manual : sans lui, l'extension de Storybook lance aussi axe, et les deux analyses se bloquent si la machine est lente.
+      await page.goto(`/iframe.html?id=${id}&viewMode=story&globals=theme:${theme};a11y.manual:!true`);
       await expect(page.locator('body'), id).toHaveClass(/sb-show-main/);
       await expect(page.locator('html'), id).toHaveAttribute('data-theme', theme);
       await page.evaluate(() => document.fonts.ready);
