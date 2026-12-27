@@ -3,6 +3,8 @@ import type { ReactElement, ReactNode, RefObject } from 'react';
 import { Bouton } from './Bouton';
 import { Icone } from '../outils/Icone';
 import { cx } from '../outils/VisuellementMasque';
+// Retours.css porte .rp-fermer, le bouton Fermer partagé avec Alerte et Notification.
+import './Retours.css';
 import './Superpositions.css';
 
 /* ------------------------------------------------------------------ */
